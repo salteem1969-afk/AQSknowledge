@@ -61,7 +61,7 @@ menu ul li a{
     justify-content:left;
     padding: 70px 50px;
     position: relative;
-    background-image: url('./img/icons.jpg');
+    background-image: url('icons.jpg');
     background-size:cover;
     background-position: center;
     background-repeat: repeat-x;
